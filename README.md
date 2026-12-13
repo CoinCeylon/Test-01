@@ -46,7 +46,7 @@ Requirements: [Node.js](https://nodejs.org) 20 or newer, a browser with the [Lac
 3. **Run the app:**
 
    ```bash
-   git clone <this repository's URL>
+   git clone <https://github.com/CoinCeylon/Test-01>
    cd <repository folder>
    npm install
    npm run dev
