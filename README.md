@@ -59,7 +59,7 @@ Run the offline sanity test with `npm test`. It builds a transaction from a fake
 
 ## Demo
 
-- Demo video (2-4 min): `TODO: add link`
+- Demo video (2-4 min): `https://youtu.be/qxKa4Myuv2A`
 
 
 ## Adoption brief
