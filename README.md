@@ -60,7 +60,7 @@ Run the offline sanity test with `npm test`. It builds a transaction from a fake
 ## Demo
 
 - Demo video (2-4 min): `TODO: add link`
-- Example Preprod transaction: `TODO: paste explorer link, e.g. https://preprod.cexplorer.io/tx/<your tx hash>`
+
 
 ## Adoption brief
 
