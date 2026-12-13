@@ -68,13 +68,12 @@ Run the offline sanity test with `npm test`. It builds a transaction from a fake
 - **Who pays:** organisers, via the tiny per-check-in network fee (a fraction of one ADA). A production version could bundle many check-ins into one transaction to cut cost further.
 - **Where blockchain adds value:** tamper-evident records that anyone can verify independently, with no central database to trust or maintain.
 
-## Current limitations (honest status)
+## Current limitations
 
 This is a deliberately small first prototype.
 
 - Testnet only. It is not audited and must not be used with real funds.
 - Anyone can submit a record claiming any attendee ID, so it proves *"someone with this ID value recorded this"*, not identity. A real version would need organiser-issued check-in codes or signatures.
-- Hashing short or guessable IDs (like sequential student numbers) can be brute-forced. A production version should add a secret salt held by the organiser.
 - Uses the SDK's built-in protocol parameters when building the transaction rather than fetching them live.
 
 ## License
