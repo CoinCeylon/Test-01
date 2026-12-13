@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cardano Attendance Proof</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="badge">Cardano Preprod testnet · no real funds</p>
+        <h1>Attendance Proof</h1>
+        <p class="lead">
+          Check in to an event by recording a fingerprint of your attendance on the Cardano blockchain.
+          Anyone can later verify it, and nobody can quietly edit it.
+        </p>
+      </header>
+
+      <section class="card" id="step-connect">
+        <h2>1. Connect your wallet</h2>
+        <p class="hint">Use a wallet such as Lace set to the <strong>Preprod</strong> network, with some free test ADA from the faucet.</p>
+        <div id="wallet-list" class="row"></div>
+        <p id="wallet-status" class="status"></p>
+      </section>
+
+      <section class="card" id="step-record">
+        <h2>2. Record attendance</h2>
+        <label>Event name
+          <input id="event" maxlength="40" placeholder="UniHack 2026 Grand Finale" value="UniHack 2026 Grand Finale" />
+        </label>
+        <label>Your attendee ID
+          <input id="attendee" maxlength="40" placeholder="e.g. student number" />
+        </label>
+        <p class="hint">Only a SHA-256 hash of the event and your ID is stored on-chain, never the ID itself.</p>
+        <button id="record" disabled>Record attendance on-chain</button>
+        <p id="record-status" class="status"></p>
+      </section>
+
+      <section class="card" id="step-verify">
+        <h2>3. Verify a check-in</h2>
+        <label>Transaction hash
+          <input id="verify-tx" placeholder="Paste a transaction hash" />
+        </label>
+        <label>Event name <span class="optional">(optional, to check a specific person)</span>
+          <input id="verify-event" placeholder="UniHack 2026 Grand Finale" />
+        </label>
+        <label>Attendee ID <span class="optional">(optional)</span>
+          <input id="verify-attendee" placeholder="e.g. student number" />
+        </label>
+        <button id="verify">Verify</button>
+        <p id="verify-status" class="status"></p>
+      </section>
+
+      <footer>Apache-2.0 · Built for UniHack 2026 on Cardano</footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
